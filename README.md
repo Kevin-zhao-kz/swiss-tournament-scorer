@@ -1,3 +1,11 @@
+> ⚠️ This project is no longer maintained.
+>
+> Try the new version instead: **[Yu-Gi-Oh! Swiss tournament app v1.9](https://github.com/Kevin-zhao-kz/yugioh-swiss/releases/tag/v1.9)** — Swiss rounds and knockout-only mode, with a bracket view, in Español / 中文 / English. Download the APK from the release page.
+>
+> ⚠️ Este proyecto ya no se mantiene.
+>
+> Prueba la nueva versión: **[Yu-Gi-Oh! Swiss tournament app v1.9](https://github.com/Kevin-zhao-kz/yugioh-swiss/releases/tag/v1.9)** — rondas suizas y modo solo eliminatoria, con cuadro de eliminatorias, en Español / 中文 / English. Descarga el APK desde la página de la versión.
+
 # Firebase Quickstarts for Android
 
 A collection of quickstart samples demonstrating the Firebase APIs on Android. For more information, see https://firebase.google.com.
